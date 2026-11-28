@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Seals">
-<meta name="app-version" content="13">
+<meta name="app-version" content="14">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#17151c">
 <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFJklEQVR4nO3dQbLbNhBFUTiVkfeRUTaRudfi1Xgt3lrGGaBKxdLPkyASQL9u3jO2LRC8bH7TsvTt77/+acD/+SN6AfBFHJCIAxJxQCIOSMQBiTggEQck4oBEHJCIAxJxQCIOSMQBiTggEQck4oBEHJCIAxJxQCIOSMQBiTggEQck4oBEHJCIAxJxQCIOSMQBiTggEQck4oBEHJCIA9Kf0QsI8/vX9/Ff/OPnv+tWYuvbfT4w7qMaXrtJK8XjmBiEUjiUmnFsaOKrepVUiyMki6NKidSJIzyLoxqJVIjDKouj7InkjsM2i6O8iWSNI0UWRxkTSfmENF0ZLeea802O/c+ybvv0LFMc10/SlHNjsowN0sRx5ZQsOhmGS5orRxznTsO2E2C+vNMSxHFi60P2Pcs6x7nH8emOh293ugW/YB1H3rdc5F35ke9zjtT7+9F6bB+BmE6O8f1yy+JJ6gNxnBypN/TJ+AoN54ddHJXK6PL24XVbGdydLFk8SXd0dpPjLZ+9+1S6lRvFMXJhpdvfJyPr97m5uMRxhzK6RH1YxGGyF1Yc9sQijhE1xkaX5Vji47jPDeUoxc0lwf+VXVrG6xOw9KV//Pw3/PS/FhxHyO6Mv+jxV0a9DSBwasbfVl6buzW/f30/neOV36uY3y4jn5C+3euJezf3vE5PdufLjXOfHFNMv+LNf1aYJWxy7LlcVp/FWde05/CoPDk2XN+1R0hMHBsulG2nbcoLvT3ekAprTo7NW1l1fjjGcXFsmD87UQz/WhsQx9KTF3gRr37p/YfmODlgwi6OK9M1/N5/cQFudxa7OE4LL6MzWcYUu+OotHf7bd49r8lxeq5aNVfmoxm84oCVCnFYjY3OcEknVIgDi2yNo8b1FGvnHhpNDqufxQL57INRHOfYTiPbhY1LHwfWIQ5IxAGJOCARByTigEQckIgDEnFASh+Hz8PmJ7YLG5c+DqxjFEeBf4yYwmcftsZRYNKG27mHRpPjNMPmDJd0QoU4sEiROKyuVKvFXOEVh8/PYlGsdmB3HOuuKpPrdfWnU677w7/ymhwXhfcRvoC57OKwmqubuR27XRwXBV67xcZGC4lj9SaGnKQNL7r/uBwnR7qPUErxqZgnOMYxxbY+6t1NHmLi2PPJiolGveeH1Cb4So0r+p6umNiFB8ZD2G1l58eyTj+RN/lg/OKT42HWCLnDwHgI/tLhkIvmXCKLsrAdG81/cqz4qqLjHxj4NV5vXz1ccBzh33NmfpuIXV6C5xzml9dp/scVH0eKL9GcLsUXpsbHMahSH1mOxSKO8EvEkMOeWMTR7nRzSXFD6VziaPfoI1EZzSqOQXn7SLfy4CekX43voM8V9lbSg7KbHOO7k+VCTFpGM4yj1eojbxnN8Lby8NGJN9zZ7OtvnpOj+2i/3EZIgTKa8+ToPj3r4RudbsEvuMfRTk2FkB3Pss5xCeJoZm/P+cp8eafliKNZfque4ZLmShNHs3kHqMkyNsgUR7f/XenO74NfKl8cze8vroNyldGcn3O8kG6XW841p5wcDylGSMYsutxxdLaJ5M2iqxBHZ5VI9iy6OnF04YnUyKKrFkcXkkilLLqacTxsqKReEw/F4zi67bOs024Ux5Mab7lY6r5x4K2UT0ixB3FAIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFA+g/YPOChJ6VqGQAAAABJRU5ErkJggg==">
@@ -50,6 +50,109 @@ details[open]{padding-bottom:14px}
 :root{--ok:#2e7d5b}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ok:#5fc79a}}
 :root[data-theme="dark"]{--ok:#5fc79a}
+.tier ul{list-style:none;padding:0}
+.tier li{padding:0;margin:0}
+.tier label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;cursor:pointer}
+.tier input{width:22px;height:22px;flex:none;margin:0;padding:0;accent-color:var(--ok)}
+.tier label:has(input:checked) span{text-decoration:line-through;color:var(--mute)}
+.chips a.done{opacity:.45;text-decoration:line-through}
+.row2{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 10px}
+.row2 .meta{margin:0}
+.all{padding:3px 10px;margin-left:10px;font-size:.8rem}
+.stp{--c:var(--mute)}
+.sres{color:var(--mute);font-size:.8rem;margin:0 0 10px}
+.sg{display:block}
+.sgi{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;padding-bottom:12px}
+.stp details.sec{border:1px solid var(--line);box-shadow:none;margin:8px 0;background:var(--bg);border-radius:10px;padding:0 12px}
+.stp .sec summary{font-size:.95rem;padding:11px 0;min-height:0}
+.sf{display:flex;flex-direction:column;gap:2px;font-size:.8rem;color:var(--mute)}
+.sf input{width:100%}
+.sh{grid-column:1/-1;margin:10px 0 0;font-weight:600;font-size:.85rem;color:var(--ink)}
+.sf.sc{flex-direction:row;align-items:center;gap:10px}
+.sf.sc input{width:22px;height:22px;min-height:0}
+.sact{display:flex;align-items:center;gap:10px;margin-top:10px}
+.sact .sres{margin:0}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.hb{display:flex;gap:6px}
+#sb{padding:3px 10px;font-size:.8rem}
+#sb.on{background:var(--ink);color:var(--bg)}
+.stp{position:fixed;left:0;right:0;bottom:0;max-width:900px;margin:0 auto;z-index:30;max-height:80vh;overflow:auto;background:var(--card);border:1px solid var(--line);border-bottom:0;border-radius:14px 14px 0 0;padding:14px 14px calc(14px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 16px rgba(0,0,0,.25)}
+.stp[hidden]{display:none}
+.sth{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;font-weight:600}
+.sth span span{color:var(--mute);font-weight:400;font-size:.8rem}
+#th{padding:3px 10px;font-size:.8rem}
+.tier h3{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tt{font-size:.75rem;padding:3px 10px;border-radius:999px;font-weight:400}
+.tier li{position:relative}
+.next{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--ok);border-radius:10px;padding:10px 14px;margin:0 0 12px;cursor:pointer}
+.next h2{margin:0 0 4px;font-size:.95rem}
+.next ul{margin:0;padding-left:18px;font-size:.9rem}
+.pg{display:flex;align-items:center;gap:8px;margin:0 0 8px 32px}
+.pg .tr{flex:1;height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.pg i{display:block;height:100%;width:0;border-radius:3px;transition:width .25s,background .25s}
+.pg b{font-size:.72rem;font-weight:600;color:var(--mute);min-width:34px;text-align:right}
+.upd{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;z-index:20}
+.upd[hidden]{display:none}
+.tf{display:none!important}
+#cl{display:none}
+body.cl #cl{display:block}
+body.cl #app,body.cl #next,body.cl #none{display:none!important}
+.cli{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--ok);border-radius:10px;padding:10px 14px;margin-bottom:8px;cursor:pointer}
+.cli small{display:block;color:var(--mute)}
+.cli .pg{margin:6px 0 0}
+.tfb{flex:none;border-radius:999px;padding:4px 10px;font-size:.8rem;background:var(--chip)}
+.tfb.on{background:var(--ink);color:var(--bg)}
+.el{margin:10px 0;font-size:.85rem}
+.el div{display:flex;justify-content:space-between;gap:8px;padding:4px 0;border-bottom:1px solid var(--line)}
+.el span+span{color:var(--mute);text-align:right}
+.trk{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--ok);border-radius:10px;padding:12px 14px;margin:14px 0}
+.trk h2{margin:0 0 8px;font-size:.95rem}
+.trow{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid var(--line);flex-wrap:wrap}
+.tn{width:56px;font-weight:600;border-left:4px solid var(--c);padding-left:8px}
+.trow input{flex:none;width:64px;text-align:center}
+.trow button{width:36px;height:36px;padding:0}
+.tg{flex:1;min-width:150px;color:var(--mute);font-size:.8rem}
+.tga{margin-top:8px}
+abbr[data-tip]{text-decoration:underline dotted;text-underline-offset:2px;cursor:help}
+#tip{position:fixed;z-index:40;background:var(--ink);color:var(--bg);padding:5px 10px;border-radius:8px;font-size:.8rem;max-width:260px;pointer-events:none}
+#tip[hidden]{display:none}
+html{scroll-padding-top:185px}
+.seg{display:flex;gap:4px;background:var(--chip);padding:3px;border-radius:10px;margin-top:8px}
+.seg button{flex:1;border:0;background:transparent;padding:6px 10px;color:var(--mute);font-weight:600;border-radius:8px;font-size:.85rem}
+.seg button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.2)}
+details{box-shadow:0 1px 2px rgba(0,0,0,.08)}
+body.todo .is-done,body.todo .tier-done,body.todo .seal-done,body.todo .chips a.done{display:none}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+<div class="hd"><h1>Seal checklist</h1><span class="hb"><button id="sb" type="button" aria-expanded="false" aria-controls="stp">Stats</button><button id="th" type="button" aria-label="Theme">◐ Auto</button></span></div>
+<div class="sub" id="count"></div>
+<div class="row"><input id="q" type="search" placeholder="Search a seal, requirement or reward" aria-label="Search"><button id="tog">Collapse all</button><button id="reset">Reset</button></div>
+<div class="seg" id="seg"><button type="button" data-m="all" class="on">All</button><button type="button" data-m="todo">Unfinished only</button><button type="button" data-m="cl">Closest</button></div>
+<div class="bar"><i id="fill"></i></div>
+<nav class="chips" id="chips" aria-label="Jump to seal"></nav>
+</div>
+<section class="stp" id="stp" hidden><div class="sth"><span>My stats · auto-tick<span id="sc"></span></span><button id="sx" type="button">Close</button></div><p class="sres">Fill in what you have, then tap Auto-tick: every requirement at or below your value gets ticked. Blank fields are ignored. Your four 18★ element counts also cover the Own <abbr data-tip="Flower Fairy">FF</abbr> star requirements, and your fairy level covers the Deploy <abbr data-tip="Flower Fairy">FF</abbr> ones. Tap any dotted abbreviation to see what it means.</p><div class="sact"><button id="sapply" type="button">Auto-tick</button><button id="sall" type="button">Open all</button><span class="sres" id="sres"></span></div><div class="sact"><button id="bx" type="button">Export</button><button id="bc" type="button">Copy</button><button id="bi" type="button">Import</button><button id="bp" type="button">Paste</button><span class="sres" id="bres"></span><input type="file" id="bf" accept=".json,application/json" hidden></div><div class="el" id="el"></div><div class="sg" id="sg"></div></section>
+<p class="meta" id="meta"></p>
+<nav class="chips" id="tf" aria-label="Filter by type"></nav>
+<div class="next" id="next"></div>
+<div id="cl"></div>
+<div id="app"></div>
+<p class="none" id="none">Nothing matches that search.</p>
+<section class="trk" id="trk"></section>
+</main>
+<div id="tip" role="tooltip" hidden></div>
+<div class="upd" id="upd" hidden><span>New version available</span><button id="rl" type="button">Reload</button></div>
+<script>
+var D=[
+["Origin","#b5b5b5","Combat Power 8,000|Path of Fire Sword Floor 1|Deploy Flower Fairy Level 2 x1|Character Level 19;;Combat Power 18,000|Total Level deployed Flower Fairy 20|Total Equipment Enhancement Level 30|Clear Ancient Ruins Level 20 2x;;Combat Power 32,000|Path of Fire Sword Floor 7|Deploy Flower Fairy for assistance: 1|Deploy Flower Fairy Level 40 x1","300 Summon Seed, 150 Elemental Seed;;300 Summon Seed, 150 Elemental Seed;;300 Summon Seed, 1 Rose Knight Armor"],
+["Oath","#8fd0a8","Combat Power 80,000|Path of Fire Sword Floor 13|Activate Flower Fairy echo: any|Total Star Level of Equipment 4;;Combat Power 130,000|Path of Fire Sword Floor 20|Total Equipment Enhancement Level 150|Total skill Level 20;;Combat Power 180,000|Path of Fire Sword Floor 27|Deploy Flower Fairy Level 80 x1|Flower Fairy progresses 1 time","750 Summon Seed, 150 Elemental Seed;;450 Summon Seed, 150 Elemental Seed;;450 Summon Seed, 1 Rose Knight Gloves"],
+["Symbiosis","#b9b9f2","Combat Power 230,000|Path of Fire Sword Floor 38|Own Flower Fairy 7-Star x3|Equipment Resonance Level 4;;Combat Power 280,000|Path of Fire Sword Floor 43|Deploy Flower Fairy Level 80 x2|Total Class Advance Level 3;;Combat Power 340,000|Path of Fire Sword Floor 50|Flower Fairy progresses 2 times|Total inlaid Crystal Level 15","900 Summon Seed, 150 Elemental Seed;;600 Summon Seed, 150 Elemental Seed;;600 Summon Seed, 1 Rose Knight Shoes"],
+["Crow","#f7a8f5","Combat Power 400,000|Path of Fire Sword Floor 55|Own Flower Fairy 8-Star x3|Equipment Resonance Level 6;;Combat Power 460,000|Path of Fire Sword Floor 59|Deploy Flower Fairy Level 80 x4|Total Equipment Star Level 16;;Combat Power 520,000|Path of Fire Sword Floor 65|Flower Fairy progresses 4 times|Own Flower Fairy 9-Star x3","b;;a;;750 Summon Seed, 1 Rose Knight Helmet"],
+["Sacrifice","#f5c566","Combat Power 580,000|Path of Fire Sword Floor 75|Complete Elemental Realm 1x|Total inlaid Crystal Level 30;;Combat Power 660,000|Path of Fire Sword Floor 81|Deploy Flower Fairy Level 160 x2|Total skill Level 60;;Combat Power 740,000|Path of Fire Sword Floor 90|Flower Fairy progresses 6 times|Equipment Resonance Level 8","b;;a;;750 Summon Seed, 1 Sword Wing"],
+["Solitary","#d9bccb","Combat Power 820,000|Path of Fire Sword Floor 98|Own Flower Fairy 9-Star x4|Total Relic Enhancement Level 20;;Combat Power 900,000|Path of Fire Sword Floor 104|Deploy Flower Fairy Level 160 x4|Total inlaid Crystal Level 45;;Combat Power 980,000|Path of Fire Sword Floora-theme="dark"]{--ok:#5fc79a}
 .tier ul{list-style:none;padding:0}
 .tier li{padding:0;margin:0}
 .tier label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;cursor:pointer}
